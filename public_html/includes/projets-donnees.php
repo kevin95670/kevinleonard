@@ -3,7 +3,7 @@ $projets = [
     [
         'cle' => 'dream-and-swim',
         'nom' => 'Dream & Swim',
-        'texte' => 'Site vitrine pour une entreprise de dépannage, réparation et construction de piscines. Mon premier site client, en cours de réalisation.',
+        'texte' => 'Site vitrine pour une entreprise de dépannage, réparation et construction de piscines. Mon premier site client.',
         'technos' => 'WordPress · Elementor',
         'image' => 'dream-and-swim.webp',
         'adresse' => 'https://dreamandswim.fr/',
