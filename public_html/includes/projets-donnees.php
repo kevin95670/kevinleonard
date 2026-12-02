@@ -45,6 +45,17 @@ $projets = [
         'filtres' => ['application'],
     ],
     [
+        'cle' => 'cinemax',
+        'nom' => 'Cinemax',
+        'texte' => "Site fictif de séances de cinéma près de chez soi : recherche de films, réservation de places à régler à l'accueil, alertes de sortie, favoris et avis, avec un espace gérant pour programmer les séances.",
+        'technos' => 'Symfony 7 · Vue.js · Tailwind · MySQL',
+        'image' => 'cinemax.webp',
+        'adresse' => 'https://cinemax.kevinleonard.fr/',
+        'lien' => 'Voir le site →',
+        'statut' => 'en-ligne',
+        'filtres' => ['application'],
+    ],
+    [
         'cle' => 'petite-source',
         'nom' => 'Petite Source',
         'texte' => 'Mini-piscines et spas hors-sol. Conçu en entier, du design au code.',
